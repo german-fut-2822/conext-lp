@@ -22,7 +22,7 @@ window.CONEXT_I18N = {
 
   'hero.title': { es: 'La solución exacta que tu operación necesita', en: 'The exact solution your operation needs' },
   'hero.lead': { es: 'Proveedor líder de metales no ferrosos y piezas especializadas para la industria metalúrgica.', en: 'Leading supplier of non-ferrous metals and specialized parts for the metallurgical industry.' },
-  'hero.body': { es: 'Somos una empresa mexicana con más de <strong>28 años</strong> comprometidos con la más alta calidad y el desarrollo de soluciones a la medida de cada cliente.', en: 'We are a Mexican company with more than <strong>28 years</strong> committed to the highest quality and to developing solutions tailored to each customer.' },
+  'hero.body': { es: 'Somos una empresa mexicana con más de <strong>28 años</strong> comprometidos con la más alta calidad y el desarrollo de soluciones a la medida de cada cliente.', en: 'For more than <strong>28 years</strong>, we have been a Mexican company committed to the highest quality and developing solutions tailored to each customer.' },
   'hero.cta1': { es: 'Solicita tu cotización', en: 'Request a quote' },
   'hero.cta2': { es: 'Ver catálogo de productos', en: 'View product catalog' },
   'hero.chip1': { es: 'Presencia y alcance internacional', en: 'International presence and reach' },
@@ -36,7 +36,7 @@ window.CONEXT_I18N = {
   'nosotros.lead': { es: 'Desde <strong>1998</strong>, CONEXT es una empresa mexicana fundada en Monterrey, Nuevo León. Iniciamos comercializando metales no ferrosos y, con los años, crecimos hacia minerales, productos químicos industriales y fabricación de aleaciones, de la mano de Fundición Maxxima.', en: 'Since <strong>1998</strong>, CONEXT has been a Mexican company founded in Monterrey, Nuevo León. We started out trading non-ferrous metals and, over the years, grew into minerals, industrial chemicals and alloy manufacturing, alongside Fundición Maxxima.' },
   'nosotros.stat1': { es: 'Años de experiencia', en: 'Years of experience' },
   'nosotros.stat2': { es: 'Año de fundación', en: 'Year founded' },
-  'nosotros.stat3': { es: 'Países con presencia', en: 'Countries with presence' },
+  'nosotros.stat3': { es: 'Países con presencia', en: 'Countries where we operate' },
   'nosotros.mision.title': { es: 'Misión', en: 'Mission' },
   'nosotros.mision.body': { es: 'En CONEXT estamos comprometidos con la calidad, entregando a nuestros clientes productos a un precio competitivo y asesoría técnica de acuerdo a sus necesidades.', en: 'At CONEXT we are committed to quality, delivering our customers products at a competitive price along with technical guidance tailored to their needs.' },
   'nosotros.vision.title': { es: 'Visión', en: 'Vision' },
@@ -84,7 +84,7 @@ window.CONEXT_I18N = {
 
   'maxxima.page.heroEyebrow': { es: 'Empresa hermana', en: 'Sister company' },
   'maxxima.page.heroTitle': { es: 'Fundición propia para cada aleación que necesitas', en: 'Our own foundry for every alloy you need' },
-  'maxxima.page.heroLead': { es: 'Más de 15 años fundiendo metales no ferrosos bajo especificación, con laboratorio propio y control de calidad por lote.', en: 'More than 15 years smelting non-ferrous metals to spec, with our own lab and batch-by-batch quality control.' },
+  'maxxima.page.heroLead': { es: 'Más de 15 años fundiendo metales no ferrosos bajo especificación, con laboratorio propio y control de calidad por lote.', en: 'Over 15 years of melting non-ferrous metals to specification, with an in-house laboratory and quality control for every batch.' },
 
   'productos.page.heroEyebrow': { es: 'Productos', en: 'Products' },
   'productos.page.heroTitle': { es: 'Catálogo completo de metales no ferrosos y químicos industriales', en: 'Full catalog of non-ferrous metals and industrial chemicals' },
