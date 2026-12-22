@@ -255,7 +255,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // Contact forms (Inicio + Fundición Maxxima share the same handler)
-  var CONTACT_ENDPOINT = '/api/contacto';
+  var CONTACT_ENDPOINT = '/api/contacto.php';
 
   document.querySelectorAll('.contact-form').forEach(function (form) {
     var feedback = form.querySelector('[data-feedback]');
