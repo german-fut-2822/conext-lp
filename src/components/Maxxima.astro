@@ -49,6 +49,24 @@ const STAT_ICONS = {
     )}
 
     {!condensed && (
+      <div class="maxxima-cert reveal" style="--d:1">
+        <img src="/assets/img/iso-9001-logo.png" alt="Certificación ISO 9001:2015" data-i18n-alt-es="Certificación ISO 9001:2015" data-i18n-alt-en="ISO 9001:2015 certification" class="maxxima-cert-badge" loading="lazy">
+        <div class="maxxima-cert-text">
+          <span class="maxxima-cert-tag" data-i18n="maxxima.cert.tag">Certificación vigente</span>
+          <h3 data-i18n="maxxima.cert.title">Fundición Maxxima, certificada ISO 9001:2015</h3>
+          <p data-i18n="maxxima.cert.body">Nuestro sistema de gestión de calidad fue evaluado y registrado por Intertek, con alcance en la fabricación de productos de fundición de metales no ferrosos y sus aleaciones, productos químicos, y el reciclaje de subproductos generados en la industria metalúrgica.</p>
+          <a
+            class="btn-ghost light maxxima-cert-link"
+            href="/assets/docs/certificado-iso-9001-2015-maxxima.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="maxxima.cert.link"
+          >Ver certificado ISO</a>
+        </div>
+      </div>
+    )}
+
+    {!condensed && (
     <div class="stat-row stat-row-dark">
       <div class="stat-card dark reveal" style="--d:1">
         <span class="stat-icon" aria-hidden="true" set:html={STAT_ICONS.clock} />
